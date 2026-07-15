@@ -1,0 +1,34 @@
+# IntelliJ project files
+.idea/
+*.iml
+*.iws
+
+# Gradle files
+.gradle/
+build/
+*/build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log files
+*.log
+
+# Android Studio captures
+captures/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backend / Java specific
+bin/
+out/
+
+# Others
+.kotlin/
